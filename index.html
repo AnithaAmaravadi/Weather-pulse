@@ -1,0 +1,130 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>🌦️ Advanced Weather Dashboard</h1>
+         <p>Live weather updates with accurate forecasts at your fingertips.</p>
+        </header>
+
+        <section class="search-section">
+            <div class="search-box">
+                <input type="text" id="city-input" placeholder="Search any city, district, or state...">
+                <button id="location-btn" title="Use my location">📍</button>
+                <button id="search-btn">Search</button>
+            </div>
+            <!-- Search Suggestions Dropdown -->
+            <div id="suggestions" class="suggestions hidden"></div>
+        </section>
+
+        <!-- Loading State -->
+        <div id="loading" class="loading hidden">
+            <div class="spinner"></div>
+            <p>Fetching live weather data...</p>
+        </div>
+
+        <!-- Error State -->
+        <div id="error-message" class="error-box hidden"></div>
+
+        <!-- Dashboard -->
+        <main id="dashboard" class="dashboard hidden">
+            <!-- Main Weather Card -->
+            <div class="main-card">
+                <div class="location-info">
+                    <h2 id="city-name">--</h2>
+                    <p id="local-time">--</p>
+                </div>
+                <div class="weather-main">
+                    <span id="weather-icon" class="icon">🌡️</span>
+                    <div class="temp-details">
+                        <h1 id="temp">--°C</h1>
+                        <p id="weather-desc">--</p>
+                        <p id="feels-like">Feels like --°C</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Current Metrics Grid -->
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <span class="metric-icon">💧</span>
+                    <div class="metric-info">
+                        <p class="metric-label">Humidity</p>
+                        <h3 id="humidity-val">--%</h3>
+                    </div>
+                </div>
+                <div class="metric-card">
+                    <span class="metric-icon">💨</span>
+                    <div class="metric-info">
+                        <p class="metric-label">Wind Speed</p>
+                        <h3 id="wind-val">-- km/h</h3>
+                    </div>
+                </div>
+                <div class="metric-card">
+                    <span class="metric-icon">🧭</span>
+                    <div class="metric-info">
+                        <p class="metric-label">Wind Direction</p>
+                        <h3 id="wind-dir-val">--°</h3>
+                    </div>
+                </div>
+                <div class="metric-card">
+                    <span class="metric-icon">🌡️</span>
+                    <div class="metric-info">
+                        <p class="metric-label">Pressure</p>
+                        <h3 id="pressure-val">-- hPa</h3>
+                    </div>
+                </div>
+                <div class="metric-card">
+                    <span class="metric-icon">☀️</span>
+                    <div class="metric-info">
+                        <p class="metric-label">UV Index</p>
+                        <h3 id="uv-val">--</h3>
+                    </div>
+                </div>
+                <div class="metric-card">
+                    <span class="metric-icon">👁️</span>
+                    <div class="metric-info">
+                        <p class="metric-label">Visibility</p>
+                        <h3 id="visibility-val">-- km</h3>
+                    </div>
+                </div>
+                <div class="metric-card">
+                    <span class="metric-icon">🌅</span>
+                    <div class="metric-info">
+                        <p class="metric-label">Sunrise</p>
+                        <h3 id="sunrise-val">--:--</h3>
+                    </div>
+                </div>
+                <div class="metric-card">
+                    <span class="metric-icon">🌇</span>
+                    <div class="metric-info">
+                        <p class="metric-label">Sunset</p>
+                        <h3 id="sunset-val">--:--</h3>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hourly Forecast -->
+            <section class="forecast-section">
+                <h3>⏰ Next 24 Hours</h3>
+                <div id="hourly-forecast" class="hourly-scroll"></div>
+            </section>
+
+            <!-- 7-Day Forecast -->
+            <section class="forecast-section">
+                <h3>📅 7-Day Forecast</h3>
+                <div id="daily-forecast" class="daily-grid"></div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+
+</body>
+</html>
