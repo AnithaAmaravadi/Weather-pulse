@@ -49,6 +49,12 @@ A production-grade, responsive weather application built with vanilla JavaScript
 
 ---
 
-## 🚀 Live Demo
+## 🚀 Live here check it out 
 
-**[View Live Demo](       )**
+**[View site](https://anithaamaravadi.github.io/Weather-pulse/)**
+
+ # Internship: thiranex as web development 
+ 
+ ## Task 4 - Asynchronous JavaScript & RESTful APIs
+
+
